@@ -12,7 +12,7 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      750: Critical
+      700: Critical
       850: Dead
     stateAlertDict:
       Alive: XenoHealth
@@ -128,7 +128,7 @@
     animation: WeaponArcSmash
   - type: CMArmor
     explosionArmor: 50
-    xenoArmor: 30
+    xenoArmor: 35
   - type: XenoClaws
     clawType: VerySharp
   - type: Tackle
