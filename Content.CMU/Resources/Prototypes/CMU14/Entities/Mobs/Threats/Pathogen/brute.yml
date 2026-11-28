@@ -141,7 +141,7 @@
     size: Big
   - type: XenoDevour
   - type: XenoPheromones
-    pheromonesMultiplier: 3
+    pheromonesMultiplier: 2
   - type: TacticalMapIcon
     icon:
       sprite: /Textures/CMU14/Interface/neo_blips.rsi
