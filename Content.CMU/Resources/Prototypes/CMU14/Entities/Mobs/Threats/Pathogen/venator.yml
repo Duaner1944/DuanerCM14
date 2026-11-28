@@ -124,8 +124,8 @@
         Slash: 15
         Piercing: 15
   - type: CMArmor
-    explosionArmor: 20
-    xenoArmor: 30
+    explosionArmor: 15
+    xenoArmor: 20
   - type: XenoClaws
     clawType: VerySharp
   - type: Tackle
