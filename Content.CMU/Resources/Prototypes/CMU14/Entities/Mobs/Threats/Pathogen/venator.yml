@@ -232,8 +232,8 @@
         Piercing: 20
     bloodloss: 100
   - type: CMArmor
-    explosionArmor: 20
-    xenoArmor: 25
+    explosionArmor: 15
+    xenoArmor: 20
   - type: XenoLifesteal  
     basePercentage: 0.065  
     maxPercentage: 0.085  
