@@ -13,7 +13,7 @@
     thresholds:
       0: Alive
       700: Critical
-      850: Dead
+      800: Dead
     stateAlertDict:
       Alive: XenoHealth
       Critical: XenoCrit
